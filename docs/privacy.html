@@ -1,22 +1,94 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="REALINR privacy and browser data handling information.">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="REALINR privacy and data handling: browser storage, analytics, external requests, imports, exports and shareable links.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; frame-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self';">
 <title>Privacy &amp; Data Handling — REALINR</title>
-<link rel="stylesheet" href="style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<style>.privacy-page{max-width:980px;margin:0 auto;padding:64px 24px 48px}.privacy-page .back{display:inline-block;margin-bottom:28px;color:var(--accent,#a6d96a);text-decoration:none}.privacy-page h1{margin:8px 0 22px}.privacy-page .panel{padding:28px}.privacy-page li{margin:12px 0;line-height:1.65}.privacy-page p{line-height:1.7}</style></head><body><main class="privacy-page">
+<style>
+.privacy-page{max-width:980px;margin:0 auto;padding:64px 24px 48px}
+.privacy-page .back{display:inline-block;margin-bottom:28px;color:var(--accent,#a6d96a);text-decoration:none}
+.privacy-page h1{margin:8px 0 22px}
+.privacy-page h2{margin-top:30px}
+.privacy-page .panel{padding:28px}
+.privacy-page li{margin:12px 0;line-height:1.65}
+.privacy-page p{line-height:1.7}
+.privacy-page .updated{font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<main class="privacy-page">
 <a class="back" href="index.html">← Back to REALINR</a>
 <section class="panel feature-section" aria-labelledby="privacy-data-title">
-<div class="section-heading"><div><small>PRIVACY &amp; DATA HANDLING</small><h1 id="privacy-data-title">What stays in this browser</h1></div><span class="tag">LOCAL STORAGE</span></div>
-<p class="muted">REALINR does not send your saved invoice records, client names, invoice references, invoice descriptions, fee assumptions or uploaded CSV contents to a REALINR application server. These items are processed in your browser.</p>
+<div class="section-heading">
+<div><small>PRIVACY &amp; DATA HANDLING</small><h1 id="privacy-data-title">Your data, clearly explained</h1></div>
+<span class="tag">BROWSER-FIRST</span>
+</div>
+<p class="updated">Last reviewed: 30 December 2026</p>
+<p class="muted">REALINR is a browser-based estimation workspace hosted as a static GitHub Pages site. It does not provide user accounts or a REALINR application database. Some tools save information in your current browser profile. External services still receive requests when their features are used, and analytics is loaded on the main workspace.</p>
+
+<h2>1. Information stored in this browser</h2>
+<p>The following workspace information is stored in localStorage on the device and browser profile you are using:</p>
 <ul>
-<li><strong>Stored locally:</strong> invoice tracker entries, saved calculation snapshots, editable provider fee assumptions, tax/GST scenario settings and the selected display theme. They use this browser’s local storage and remain on this device/browser profile.</li>
-<li><strong>CSV uploads:</strong> payout reconciliation and FX calibration files are read and processed in the browser. They are not uploaded by these tools.</li>
-<li><strong>Invoice previews and exports:</strong> invoice drafts open in a browser preview; downloads are created locally when you choose to export them.</li>
-<li><strong>Not sent as analytics:</strong> client names, invoice references, descriptions, invoice amounts, saved records, fee assumptions and CSV row contents are excluded from REALINR’s GA4 event parameters.</li>
-<li><strong>External requests:</strong> exchange-rate requests go to Frankfurter. Google Analytics receives limited interaction events and selected currency/rate-source metadata. This is not a promise that the browser makes no network requests.</li>
-<li><strong>Return-visit measurement:</strong> REALINR stores a local visit timestamp to distinguish a first-observed visit from a return in the same browser within 90 days. GA4 receives only the event name and a coarse first-observed/returning label from this feature. No persistent user ID, invoice amount, currency, provider selection or payout record is attached to these return events. This is browser-level measurement, not proof of freelancer identity.</li>
-<li><strong>Shareable scenario links:</strong> if you use “Copy shareable scenario link”, the invoice-list text and selected scenario values are placed in the URL. Anyone receiving that link may see them. Do not put confidential information in a shareable scenario.</li>
-</ul><p class="note">Local browser data can be cleared by clearing this site’s browser storage. It may be lost when browser data is cleared or when you use another device/profile. Avoid entering bank credentials, account identifiers or unredacted statements.</p>
-</section><footer class="site-footer"><div class="footer-top"><span class="copyright">© 2026 Prasiddhi B · REALINR</span><span>Privacy &amp; Data Handling</span></div></footer></main></body></html>
+<li>Invoice tracker entries, including client names, invoice references, amounts, currencies, due dates and payment status.</li>
+<li>Saved payout calculation snapshots, which include the invoice amount, currency, selected method and estimated net amount.</li>
+<li>Editable provider fee assumptions and GST/tax scenario settings.</li>
+<li>Your display theme preference.</li>
+<li>A timestamp used to classify a visit as first-observed or returning within a 90-day window.</li>
+<li>Settings and saved inputs used by supplementary workspace tools.</li>
+</ul>
+<p>This is local browser storage, not encrypted account storage, cloud backup or cross-device synchronisation. Anyone with access to the same unlocked browser profile may be able to view or use its saved site data. Clearing browser site data, using a different browser profile or changing devices can make these records unavailable.</p>
+
+<h2>2. Information sent to external services</h2>
+<ul>
+<li><strong>Frankfurter:</strong> REALINR requests current and historical reference exchange-rate data from the Frankfurter API. Requests identify the currency or currencies and date range needed for the selected feature. The rate provider receives normal request metadata, such as your IP address, request time and technical request headers. Invoice/client fields are not intentionally included in these rate requests.</li>
+<li><strong>Google Analytics 4:</strong> the main workspace loads Google Analytics. The application sends events for feature usage and selected interface choices. Depending on the event, parameters can include currency codes, rate-source category, provider count, report type, tool name, theme choice and a coarse first-observed/returning visit label.</li>
+<li><strong>Fonts:</strong> the main workspace loads fonts from Google Fonts. The font service receives a browser request and ordinary network metadata.</li>
+<li><strong>GitHub Pages:</strong> the website is hosted on GitHub Pages. Requests to load the site and its static assets are handled by the hosting provider, which may process standard server and security logs.</li>
+</ul>
+<p>Google Analytics is loaded on the main workspace without an in-page consent control. Analytics settings, retention, regional controls and any applicable consent configuration should be reviewed in the relevant Google account and deployment settings. This page does not claim a particular analytics retention period or guarantee that a third-party service collects no technical metadata.</p>
+
+<h2>3. What application analytics is designed not to send</h2>
+<p>The application's custom analytics events are designed not to include client names, invoice references, free-text descriptions, invoice amounts, saved calculation records, payout CSV rows or the contents of uploaded files. Currency codes and selected feature metadata may be sent as described above. This describes the custom event parameters visible in the application code; it is not a guarantee about all data that Google may collect automatically through its services or browser integrations.</p>
+
+<h2>4. CSV uploads, previews and exports</h2>
+<ul>
+<li><strong>Payout reconciliation CSV:</strong> the selected file is read in the browser and used to calculate expected-versus-actual payout differences. The reconciliation tool does not upload the file to a REALINR application server.</li>
+<li><strong>FX history CSV:</strong> the selected file is read in the browser for local calibration and diagnostics. It is not uploaded by the calibration tool.</li>
+<li><strong>Invoice preview:</strong> the invoice draft is assembled in the browser and opened as a print preview.</li>
+<li><strong>CSV and spreadsheet exports:</strong> files are generated in the browser when you choose an export action. Check the contents before sharing or storing an exported file.</li>
+</ul>
+<p>Do not select statements or files containing bank account numbers, payment credentials, identity documents or other information that is not needed for the calculation. Use redacted data. Imported files are still processed by your browser and may remain in browser memory or download locations outside REALINR's control.</p>
+
+<h2>5. Shareable scenario links</h2>
+<p>The monthly scenario sharing feature places the invoice-list text and selected scenario inputs in the URL. The payout snapshot link can also include the invoice amount and currency. Anyone who receives or can access the complete link may be able to read those values. URLs can be retained in browser history, copied into messages or logged by services that handle the request. Do not include client names, invoice references, confidential commercial terms or other sensitive information in a shareable link.</p>
+
+<h2>6. Clearing locally stored data</h2>
+<p>Use your browser's site-data or privacy settings to clear stored data for the REALINR website. This removes local workspace records and preferences for that browser profile; it does not delete downloaded exports, copied links, browser history entries, analytics records already received by Google or logs held by hosting and rate-provider services. You can also use the clear/reset controls provided by individual workspace tools where available.</p>
+
+<h2>7. Data minimisation and safe use</h2>
+<ul>
+<li>Do not enter passwords, API keys, one-time codes, card credentials or payment authentication details.</li>
+<li>Do not enter full bank or payment account numbers or upload unredacted bank statements.</li>
+<li>Use only the minimum information needed to prepare an estimate or invoice draft.</li>
+<li>Review exports and share links before sending them to anyone.</li>
+<li>Avoid using REALINR's local workspace on a shared or public device.</li>
+</ul>
+
+<h2>8. Accuracy, retention and scope</h2>
+<p>REALINR does not operate a user account system or a first-party server-side database for the workspace records described above. Local records remain until they are cleared or removed by browser/device actions. Third-party services and the hosting provider operate under their own terms, settings and retention practices. REALINR cannot delete information already received by those services from this page.</p>
+<p>This page describes the current implementation reviewed on the date above. It is an explanatory product notice, not legal advice or a promise that every browser, extension, network, hosting or third-party configuration behaves identically. The application may change; review this page when the data flows or integrations change.</p>
+
+<h2>9. Contact and security</h2>
+<p>For security reporting instructions, see <a href="https://github.com/prasiddhij/RealINR/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">REALINR's security policy</a>. Do not post private financial documents or personal data in public issues.</p>
+<p class="note"><strong>In short:</strong> workspace records are designed to stay in your browser, while exchange-rate requests, analytics, font loading and website hosting involve external services. Keep sensitive financial information out of the workspace.</p>
+</section>
+<footer class="site-footer"><div class="footer-top"><span class="copyright">© 2026 Prasiddhi B · REALINR</span><span>Privacy &amp; Data Handling</span></div></footer>
+</main>
+</body>
+</html>
