@@ -58,3 +58,38 @@ Do not enter passwords, API keys, one-time codes, card credentials, payment auth
 REALINR does not operate a user account system or first-party server-side database for the workspace records described above. Local records remain until cleared or removed by browser/device actions. Third-party services and the hosting provider operate under their own terms, settings and retention practices. REALINR cannot delete information already received by those services from this page.
 
 For security reporting, see [SECURITY.md](../SECURITY.md). Do not post private financial documents or personal data in public issues.
+
+
+## Data lifecycle and user controls
+
+Information is entered when a user types into a tool or selects a local file. REALINR does not require registration. Browser-stored records support local features such as invoice tracking, saved calculations and editable assumptions. Exchange-rate requests retrieve reference data; analytics events describe broad feature usage and selected interface interactions.
+
+Workspace records remain in the current browser profile until removed by a tool control or browser/device action. A deletion in the interface or browser does not recall information already received by an external service. REALINR has no account portal for downloading, correcting or deleting a server-side workspace profile because it does not maintain such a profile.
+
+## Cookies and similar technologies
+
+The application's own workspace persistence described in this document uses browser `localStorage`. Google Analytics may use cookies or similar identifiers depending on Google's implementation, browser settings and the active configuration. Browser privacy controls, extensions and network settings may block or alter these technologies. The project does not claim that the website is entirely cookie-free.
+
+## Security boundaries
+
+- Browser localStorage is not a password-protected vault and the project does not promise encryption at rest for these records.
+- Anyone with access to an unlocked browser profile or the ability to inspect its site data may be able to view saved workspace information.
+- Browser extensions, malware, device backups, operating-system accounts and people with administrative access may fall outside the site's security boundary.
+- Use an updated, trusted device; lock it when unattended; and avoid saving client information on shared or public computers.
+- Print previews, downloaded exports and copied share links are separate copies. Clearing local site data does not remove them.
+- Shareable links are not end-to-end encrypted private storage. Treat any values encoded in a link as information that its recipients and services handling the URL may see.
+
+## Third-party policies and control
+
+External services process requests under their own terms and privacy practices. REALINR does not control their infrastructure, security measures, retention periods or responses to legal requests. Relevant information:
+
+- [Google Privacy Policy](https://www.google.com/policies/privacy/) and [Google Analytics information](https://support.google.com/analytics/answer/6004245).
+- [Frankfurter API project](https://www.frankfurter.app/) for exchange-rate requests.
+- [GitHub Pages documentation](https://docs.github.com/en/pages) for hosting.
+- [Google Fonts privacy FAQ](https://developers.google.com/fonts/faq/privacy) for externally loaded fonts.
+
+You can choose not to enter personal or commercial information, avoid optional tools, block analytics through browser controls or extensions, and clear local site data. Blocking an external service may affect features that depend on it.
+
+## Changes to this notice
+
+This notice should be reviewed when the application adds a new data collection purpose, storage location, analytics event category, third-party integration or sharing mechanism. The review date is the last documented review, not a guarantee that external providers' practices have remained unchanged.
