@@ -269,13 +269,26 @@ The implementation and acceptance criteria for account-level provider-fee reconc
 
 ## First contributions
 
-New to REALINR? Start with one small, independently reviewable task. Read [CONTRIBUTING.md](CONTRIBUTING.md), choose an open issue and describe your proposed approach before making a larger change.
+Welcome to REALINR. You do not need to understand the entire codebase to make a useful first contribution. Start with a focused change, explain the behaviour you intend to improve and keep the pull request small enough to review.
 
-- [Keyboard accessibility coverage for the payout estimator](https://github.com/prasiddhij/RealINR/issues/41)
-- [FX snapshot validation tests](https://github.com/prasiddhij/RealINR/issues/42)
-- [Payout-engine reconciliation fixtures](https://github.com/prasiddhij/RealINR/issues/43)
+**Suggested starting points**
 
-You can also browse all [good first issues](https://github.com/prasiddhij/RealINR/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- [Improve contributor onboarding and keep starter tasks current](https://github.com/prasiddhij/RealINR/issues/57) — documentation, setup instructions and contribution links.
+- [Extend keyboard and screen-reader accessibility](https://github.com/prasiddhij/RealINR/issues/55) — accessible names, focus order and chart alternatives.
+- [Standardise FX rate freshness and fallback handling](https://github.com/prasiddhij/RealINR/issues/54) — source labels, observation dates and explicit unavailable states.
+- [Audit production deployment documentation](https://github.com/prasiddhij/RealINR/issues/53) — identify and document the canonical deployment path.
+
+These are open project issues, not pre-approved assignments. Check the issue for its current status and scope before starting. If you have an idea that is not listed, open an issue first so the approach can be discussed.
+
+**Before opening a pull request**
+
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+2. Comment on the issue with your proposed approach, especially if the change affects shared calculation or rate-handling code.
+3. Run the relevant tests and include the commands and results in your pull request.
+4. Keep provider fees labelled as illustrative unless independently supported by route- and account-relevant evidence.
+5. Never commit credentials, personal information or private payout records.
+
+Browse [all open issues](https://github.com/prasiddhij/RealINR/issues?q=is%3Aissue+is%3Aopen) for other ways to contribute.
 
 ## Contributing
 
