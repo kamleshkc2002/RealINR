@@ -84,7 +84,42 @@
 <p>REALINR does not operate a user account system or a first-party server-side database for the workspace records described above. Local records remain until they are cleared or removed by browser/device actions. Third-party services and the hosting provider operate under their own terms, settings and retention practices. REALINR cannot delete information already received by those services from this page.</p>
 <p>This page describes the current implementation reviewed on the date above. It is an explanatory product notice, not legal advice or a promise that every browser, extension, network, hosting or third-party configuration behaves identically. The application may change; review this page when the data flows or integrations change.</p>
 
-<h2>9. Contact and security</h2>
+
+<h2>9. Data lifecycle and user controls</h2>
+<p><strong>Collection:</strong> information is entered into form fields or selected through file pickers when you use a tool. The site does not require registration. Avoid entering information that is not necessary for the calculation.</p>
+<p><strong>Use:</strong> browser-stored records support features such as invoice tracking, saved calculations and editable assumptions. Exchange-rate requests are made to retrieve reference data. Analytics events are used to understand broad feature usage and interface interactions.</p>
+<p><strong>Storage:</strong> workspace records described in this notice are kept in the browser profile's local storage. The website does not provide a server-side account dashboard, user-level cloud backup or cross-device sync for these records.</p>
+<p><strong>Removal:</strong> use the relevant tool's clear/reset control or clear the site's stored data through your browser settings. Removing a record from the interface should not be treated as a request to erase information already held by an external provider.</p>
+
+<h2>10. Cookies, browser storage and similar technologies</h2>
+<p>REALINR's own workspace persistence described here uses browser localStorage. This is different from a server-side account database. Google Analytics may use cookies or similar identifiers according to Google's implementation, browser settings and the configuration in effect when the page loads. Browser privacy controls, extensions and network settings may block or alter these technologies. This notice does not claim that the site is entirely cookie-free.</p>
+
+<h2>11. Security boundaries and shared devices</h2>
+<ul>
+<li>Local storage is not a password-protected vault. A person who can use your unlocked browser profile or inspect its site data may be able to access saved workspace records.</li>
+<li>Browser extensions, malware, device backups, operating-system accounts and people with administrative access may be outside the site's security boundary.</li>
+<li>Use a trusted, updated device and browser. Lock your device when away and avoid saving client information on shared, school, library or public computers.</li>
+<li>Do not treat a print preview, downloaded export or copied share link as protected merely because it was created by REALINR.</li>
+<li>REALINR does not promise encryption at rest for browser localStorage or end-to-end encryption for shared links.</li>
+</ul>
+
+<h2>12. Third-party services and independent policies</h2>
+<p>When a feature contacts an external service, that service processes the request under its own terms and privacy practices. REALINR does not control the service's infrastructure, security measures, retention periods or response to legal requests. Review the relevant provider information:</p>
+<ul>
+<li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://support.google.com/analytics/answer/6004245" target="_blank" rel="noopener noreferrer">Google Analytics information</a>.</li>
+<li><a href="https://www.frankfurter.app/" target="_blank" rel="noopener noreferrer">Frankfurter API project</a> for the exchange-rate service used by the application.</li>
+<li><a href="https://docs.github.com/en/pages" target="_blank" rel="noopener noreferrer">GitHub Pages documentation</a> for the hosting platform.</li>
+<li><a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener noreferrer">Google Fonts privacy FAQ</a> for externally loaded fonts.</li>
+</ul>
+
+<h2>13. Your choices and requests</h2>
+<p>You can choose not to enter personal or commercial information, avoid optional tools, block analytics through browser controls or extensions, and clear local site data. Blocking a service may affect features that depend on it. Since REALINR does not provide user accounts or a first-party workspace database, there is no account portal for downloading, correcting or deleting a server-side workspace profile.</p>
+<p>For questions about this notice or to report a security concern, use the project security instructions linked below. Do not include confidential documents, credentials or unnecessary personal information in a public report.</p>
+
+<h2>14. Changes to this notice</h2>
+<p>This notice should be updated when the application adds a new data collection purpose, storage location, analytics event category, third-party integration or sharing mechanism. The review date at the top indicates the last documented review; it is not a guarantee that every external service has remained unchanged since that date. Check this page periodically before using the workspace for sensitive commercial information.</p>
+
+<h2>15. Contact and security</h2>
 <p>For security reporting instructions, see <a href="https://github.com/prasiddhij/RealINR/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">REALINR's security policy</a>. Do not post private financial documents or personal data in public issues.</p>
 <p class="note"><strong>In short:</strong> workspace records are designed to stay in your browser, while exchange-rate requests, analytics, font loading and website hosting involve external services. Keep sensitive financial information out of the workspace.</p>
 </section>
