@@ -287,21 +287,10 @@ These are open project issues, not pre-approved assignments. Check the issue for
 3. Run the relevant tests and include the commands and results in your pull request.
 4. Keep provider fees labelled as illustrative unless independently supported by route- and account-relevant evidence.
 5. Never commit credentials, personal information or private payout records.
+6. For security concerns, follow [SECURITY.md](SECURITY.md) and report vulnerabilities privately.
 
 Browse [all open issues](https://github.com/prasiddhij/RealINR/issues?q=is%3Aissue+is%3Aopen) for other ways to contribute.
 
-## Contributing
-
-Contributions are welcome. Before opening a pull request:
-
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md).
-2. Review the [Code of Conduct](CODE_OF_CONDUCT.md).
-3. Keep changes focused and document assumptions.
-4. Add or update tests for changed behaviour.
-5. Avoid presenting illustrative inputs as verified data.
-6. Do not commit credentials, personal data or private payout records.
-
-Use GitHub Issues to report bugs or propose improvements. For security concerns, follow [SECURITY.md](SECURITY.md) and report vulnerabilities privately.
 
 ## Support REALINR
 
