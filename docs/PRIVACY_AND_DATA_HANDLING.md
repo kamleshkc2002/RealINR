@@ -1,7 +1,5 @@
 # Privacy and data handling
 
-_Last reviewed: 30 December 2026_
-
 ## Scope
 
 REALINR is a browser-based estimation workspace hosted as a static GitHub Pages site. It does not provide user accounts or a first-party application database for workspace records. This document describes the current implementation reviewed on the date above. It is an explanatory product notice, not legal advice or a claim that every browser, extension, hosting or third-party configuration behaves identically.
